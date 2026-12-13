@@ -45,7 +45,8 @@ Features 24/7 stable operation (with paid node uptime reaching 100% since Q3 202
 
 A free hosting platform built specifically for developers, designed to break free from hosting cost barriers and make project deployment effortless. Supports a wide range of mainstream programming languages and execution environments.
 
-* 🌐 **Official Website**: [nothingh.com](https://nothingh.com)
+* 🌐 **Official Website**: [nothinghost.net](https://nothinghost.net)
+* 🎛️ **Client Area**: [dashboard.nothinghost.net](https://dashboard.nothinghost.net)
 * 💬 **Official Discord**: [Join Group](https://discord.gg/vqkm6kdBcX)
 
 ---
