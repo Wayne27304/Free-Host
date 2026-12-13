@@ -46,7 +46,8 @@
 
 專為開發者打造的免費託管平台，致力於打破主機費用限制，讓每個人都能輕鬆部署專案。支援多種主流開發語言與執行環境。
 
-* 🌐 **官方網站**：[nothingh.com](https://nothingh.com)
+* 🌐 **官方網站**：[nothinghost.net](https://nothinghost.net)
+* 🎛️ **客戶中心**：[dashboard.nothinghost.net](https://dashboard.nothinghost.net)
 * 💬 **官方 Discord**：[加入群組](https://discord.gg/vqkm6kdBcX)
 
 ---
