@@ -33,7 +33,7 @@ Supports over 20 server languages and games. The free plan comes packed with val
 
 ### 3. NyankoHost (雲端貓居)
 
-Features 24/7 stable operation (with paid node uptime reaching 100% since Q3 2026). If you are hosting a Discord bot, NyankoHost is your ultimate free hosting choice!
+Features 24/7 stable operation (with paid node uptime reaching 100% since Q2 2026). If you are hosting a Discord bot, NyankoHost is your ultimate free hosting choice!
 
 * **Low Latency Advantage**: US-based servers positioned close to the Discord API, keeping bot latency down to around **5 ~ 20ms**.
 
