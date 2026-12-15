@@ -424,7 +424,7 @@ html[data-ui="zh-Hans"] { --font: Inter, ui-sans-serif, system-ui, -apple-system
     <main class="content doc" data-lang="zh-Hant" lang="zh-Hant">
     <p class="crumb">Wayne Free Host / 服務條款</p>
     <h1>Wayne Free Host 服務條款</h1>
-    <p class="doc-meta">更新日期：<time datetime="2026-10-14">2026 年 10 月 14 日</time></p>
+    <p class="doc-meta">更新日期：<time datetime="2026-12-15">2026 年 12 月 15 日</time></p>
 
     <div class="custom-block info">
       <p class="title">適用範圍與同意</p>
@@ -461,26 +461,26 @@ html[data-ui="zh-Hans"] { --font: Inter, ui-sans-serif, system-ui, -apple-system
 
     <div class="table-wrap">
       <table>
-        <thead><tr><th>項目</th><th>一般使用者</th><th>管理員</th></tr></thead>
+        <thead><tr><th>項目</th><th>普通伺服器（Python 等）</th><th>Minecraft 伺服器</th><th>管理員</th></tr></thead>
         <tbody>
-          <tr><td>同時運行之伺服器數量</td><td>最多 5 台</td><td>最多 10 台</td></tr>
-          <tr><td>CPU（每台）</td><td>上限 20%</td><td>不限制</td></tr>
-          <tr><td>記憶體 RAM（每台）</td><td>上限 512 MB</td><td>不限制</td></tr>
-          <tr><td>磁碟空間（每台）</td><td>上限 1 GB</td><td>另行配置</td></tr>
-          <tr><td>備份／資料庫／網路埠口（每台）</td><td colspan="2">各最多 1 份／1 個／2 個（Allocation）</td></tr>
-          <tr><td>檔案總數／單檔大小（每台）</td><td colspan="2">不得超過 50,000 個／500 MB</td></tr>
+          <tr><td>同時運行之伺服器數量</td><td colspan="2">最多 5 台</td><td>最多 10 台</td></tr>
+          <tr><td>CPU（每台）</td><td>上限 50%</td><td>上限 100%</td><td>不限制</td></tr>
+          <tr><td>記憶體 RAM（每台）</td><td>上限 512 MB</td><td>1 ～ 4 GB</td><td>不限制</td></tr>
+          <tr><td>磁碟空間（每台）</td><td>64 MB ～ 1 GB</td><td>1 ～ 5 GB</td><td>另行配置</td></tr>
+          <tr><td>備份／資料庫／網路埠口（每台）</td><td colspan="3">各最多 1 份／1 個／2 個（Allocation）</td></tr>
+          <tr><td>檔案總數／單檔大小（每台）</td><td colspan="3">不得超過 50,000 個／500 MB</td></tr>
         </tbody>
       </table>
     </div>
 
     <h3 id="zht-c3-1">3.1 伺服器數量</h3>
-    <p>一般使用者同時最多可開啟 5 台伺服器；管理員最多 10 台。</p>
+    <p>一般使用者同時最多可開啟 5 台伺服器（不分類型）；管理員最多 10 台。</p>
     <h3 id="zht-c3-2">3.2 運算資源配額</h3>
-    <p>一般使用者每台伺服器之上限為 CPU 20%、RAM 512 MB；管理員不在此限。</p>
+    <p>伺服器依類型配置資源：普通伺服器（例如 Python 程式）每台上限為 CPU 50%、RAM 512 MB；Minecraft 伺服器每台上限為 CPU 100%、RAM 1 ～ 4 GB。實際配額於建立時依用途配置，管理員不在此限。</p>
     <h3 id="zht-c3-3">3.3 CPU 使用限制</h3>
-    <p>伺服器之 CPU 使用率於一小時內，不得長時間維持於 80% 以上。情節嚴重者，系統得降低其效能或強制關機。</p>
+    <p>伺服器之 CPU 使用率不得長時間維持於其配額上限，並影響其他使用者。情節嚴重者，系統得降低其效能或強制關機。</p>
     <h3 id="zht-c3-4">3.4 磁碟空間上限</h3>
-    <p>一般使用者每台伺服器之磁碟空間（Pterodactyl 面板之 Disk）上限為 1 GB，管理員另行配置。伺服器內所有檔案，包含世界存檔、日誌、暫存檔、模組、<code>node_modules</code> 及備份檔，均計入用量，並以面板顯示之數據為準。</p>
+    <p>每台伺服器之磁碟空間（Pterodactyl 面板之 Disk）依類型配置：普通伺服器為 64 MB ～ 1 GB，Minecraft 伺服器為 1 ～ 5 GB，管理員另行配置。伺服器內所有檔案，包含世界存檔、日誌、暫存檔、模組、<code>node_modules</code> 及備份檔，均計入用量，並以面板顯示之數據為準。</p>
     <h3 id="zht-c3-5">3.5 超過磁碟配額之處理</h3>
     <p>磁碟用量超過上限時，面板得阻止伺服器啟動、無法上傳或寫入檔案，並可能導致存檔損毀或遺失。使用者應於收到通知後 48 小時內自行清理；逾期者，管理員得直接刪除超額檔案（優先處理日誌、暫存檔及備份）或停用伺服器。因超額造成之資料損毀或遺失，本服務不負任何責任。</p>
     <h3 id="zht-c3-6">3.6 禁止規避磁碟限制</h3>
@@ -670,13 +670,13 @@ html[data-ui="zh-Hans"] { --font: Inter, ui-sans-serif, system-ui, -apple-system
     <h3 id="zht-c10-2">10.2 解釋權</h3>
     <p>Wayne 保留本條款之最終解釋權。</p>
 
-    <div class="doc-footer">最後更新於 <time datetime="2026-10-14">2026 年 10 月 14 日</time></div>
+    <div class="doc-footer">最後更新於 <time datetime="2026-12-15">2026 年 12 月 15 日</time></div>
   </main>
 
   <main class="content doc" data-lang="en" lang="en">
     <p class="crumb">Wayne Free Host / Terms of Service</p>
     <h1>Wayne Free Host Terms of Service</h1>
-    <p class="doc-meta">Last updated: <time datetime="2026-10-14">October 14, 2026</time></p>
+    <p class="doc-meta">Last updated: <time datetime="2026-12-15">December 15, 2026</time></p>
 
     <div class="custom-block info">
       <p class="title">Scope and Acceptance</p>
@@ -713,26 +713,26 @@ html[data-ui="zh-Hans"] { --font: Inter, ui-sans-serif, system-ui, -apple-system
 
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Item</th><th>Regular users</th><th>Administrators</th></tr></thead>
+        <thead><tr><th>Item</th><th>Standard servers (Python, etc.)</th><th>Minecraft servers</th><th>Administrators</th></tr></thead>
         <tbody>
-          <tr><td>Servers running at the same time</td><td>Up to 5</td><td>Up to 10</td></tr>
-          <tr><td>CPU (per server)</td><td>Up to 20%</td><td>Unlimited</td></tr>
-          <tr><td>RAM (per server)</td><td>Up to 512 MB</td><td>Unlimited</td></tr>
-          <tr><td>Disk space (per server)</td><td>Up to 1 GB</td><td>Configured separately</td></tr>
-          <tr><td>Backups / databases / network ports (per server)</td><td colspan="2">Up to 1 backup / 1 database / 2 ports (Allocations)</td></tr>
-          <tr><td>Total files / single file size (per server)</td><td colspan="2">No more than 50,000 files / 500 MB</td></tr>
+          <tr><td>Servers running at the same time</td><td colspan="2">Up to 5</td><td>Up to 10</td></tr>
+          <tr><td>CPU (per server)</td><td>Up to 50%</td><td>Up to 100%</td><td>Unlimited</td></tr>
+          <tr><td>RAM (per server)</td><td>Up to 512 MB</td><td>1 – 4 GB</td><td>Unlimited</td></tr>
+          <tr><td>Disk space (per server)</td><td>64 MB – 1 GB</td><td>1 – 5 GB</td><td>Configured separately</td></tr>
+          <tr><td>Backups / databases / network ports (per server)</td><td colspan="3">Up to 1 backup / 1 database / 2 ports (Allocations)</td></tr>
+          <tr><td>Total files / single file size (per server)</td><td colspan="3">No more than 50,000 files / 500 MB</td></tr>
         </tbody>
       </table>
     </div>
 
     <h3 id="en-c3-1">3.1 Number of Servers</h3>
-    <p>Regular users may run up to 5 servers at the same time; administrators may run up to 10.</p>
+    <p>Regular users may run up to 5 servers at the same time (of any type); administrators may run up to 10.</p>
     <h3 id="en-c3-2">3.2 Compute Quotas</h3>
-    <p>Each server of a regular user is limited to 20% CPU and 512 MB RAM. Administrators are not subject to this limit.</p>
+    <p>Resources are allocated by server type: each standard server (for example a Python app) is limited to 50% CPU and 512 MB RAM; each Minecraft server is limited to 100% CPU and 1–4 GB RAM. The actual quota is set at creation according to the intended use. Administrators are not subject to these limits.</p>
     <h3 id="en-c3-3">3.3 CPU Usage Limit</h3>
-    <p>A server's CPU usage must not stay above 80% for an extended period within any one hour. In serious cases, the system may throttle the server or shut it down by force.</p>
+    <p>A server's CPU usage must not stay at its quota limit for an extended period in a way that affects other users. In serious cases, the system may throttle the server or shut it down by force.</p>
     <h3 id="en-c3-4">3.4 Disk Space Limit</h3>
-    <p>Each server of a regular user is limited to 1 GB of disk space (the Disk value in the Pterodactyl panel); administrators are configured separately. All files in a server, including world saves, logs, temporary files, mods, <code>node_modules</code> and backups, count toward usage, and the figure shown in the panel is authoritative.</p>
+    <p>Disk space per server (the Disk value in the Pterodactyl panel) is allocated by type: 64 MB – 1 GB for standard servers and 1 – 5 GB for Minecraft servers; administrators are configured separately. All files in a server, including world saves, logs, temporary files, mods, <code>node_modules</code> and backups, count toward usage, and the figure shown in the panel is authoritative.</p>
     <h3 id="en-c3-5">3.5 Exceeding the Disk Quota</h3>
     <p>When disk usage exceeds the limit, the panel may prevent the server from starting or block uploads and writes, which may corrupt or destroy saved data. Users must clean up within 48 hours of receiving notice. After that, the administrator may delete the excess files directly (logs, temporary files and backups first) or disable the server. The Service is not liable for any data corruption or loss caused by exceeding the quota.</p>
     <h3 id="en-c3-6">3.6 No Circumventing Disk Limits</h3>
@@ -922,13 +922,13 @@ html[data-ui="zh-Hans"] { --font: Inter, ui-sans-serif, system-ui, -apple-system
     <h3 id="en-c10-2">10.2 Final Interpretation</h3>
     <p>Wayne reserves the right of final interpretation of these Terms.</p>
 
-    <div class="doc-footer">Last updated on <time datetime="2026-10-14">October 14, 2026</time></div>
+    <div class="doc-footer">Last updated on <time datetime="2026-12-15">December 15, 2026</time></div>
   </main>
 
   <main class="content doc" data-lang="zh-Hans" lang="zh-Hans">
     <p class="crumb">Wayne Free Host / 服务条款</p>
     <h1>Wayne Free Host 服务条款</h1>
-    <p class="doc-meta">更新日期：<time datetime="2026-10-14">2026 年 10 月 14 日</time></p>
+    <p class="doc-meta">更新日期：<time datetime="2026-12-15">2026 年 12 月 15 日</time></p>
 
     <div class="custom-block info">
       <p class="title">适用范围与同意</p>
@@ -965,26 +965,26 @@ html[data-ui="zh-Hans"] { --font: Inter, ui-sans-serif, system-ui, -apple-system
 
     <div class="table-wrap">
       <table>
-        <thead><tr><th>项目</th><th>一般用户</th><th>管理员</th></tr></thead>
+        <thead><tr><th>项目</th><th>普通服务器（Python 等）</th><th>Minecraft 服务器</th><th>管理员</th></tr></thead>
         <tbody>
-          <tr><td>同时运行之服务器数量</td><td>最多 5 台</td><td>最多 10 台</td></tr>
-          <tr><td>CPU（每台）</td><td>上限 20%</td><td>不限制</td></tr>
-          <tr><td>内存 RAM（每台）</td><td>上限 512 MB</td><td>不限制</td></tr>
-          <tr><td>磁盘空间（每台）</td><td>上限 1 GB</td><td>另行配置</td></tr>
-          <tr><td>备份／数据库／网络端口（每台）</td><td colspan="2">各最多 1 份／1 个／2 个（Allocation）</td></tr>
-          <tr><td>文件总数／单个文件大小（每台）</td><td colspan="2">不得超过 50,000 个／500 MB</td></tr>
+          <tr><td>同时运行之服务器数量</td><td colspan="2">最多 5 台</td><td>最多 10 台</td></tr>
+          <tr><td>CPU（每台）</td><td>上限 50%</td><td>上限 100%</td><td>不限制</td></tr>
+          <tr><td>内存 RAM（每台）</td><td>上限 512 MB</td><td>1 ～ 4 GB</td><td>不限制</td></tr>
+          <tr><td>磁盘空间（每台）</td><td>64 MB ～ 1 GB</td><td>1 ～ 5 GB</td><td>另行配置</td></tr>
+          <tr><td>备份／数据库／网络端口（每台）</td><td colspan="3">各最多 1 份／1 个／2 个（Allocation）</td></tr>
+          <tr><td>文件总数／单个文件大小（每台）</td><td colspan="3">不得超过 50,000 个／500 MB</td></tr>
         </tbody>
       </table>
     </div>
 
     <h3 id="zhs-c3-1">3.1 服务器数量</h3>
-    <p>一般用户同时最多可打开 5 台服务器；管理员最多 10 台。</p>
+    <p>一般用户同时最多可打开 5 台服务器（不分类型）；管理员最多 10 台。</p>
     <h3 id="zhs-c3-2">3.2 计算资源配额</h3>
-    <p>一般用户每台服务器之上限为 CPU 20%、RAM 512 MB；管理员不在此限。</p>
+    <p>服务器依类型配置资源：普通服务器（例如 Python 程序）每台上限为 CPU 50%、RAM 512 MB；Minecraft 服务器每台上限为 CPU 100%、RAM 1 ～ 4 GB。实际配额于创建时依用途配置，管理员不在此限。</p>
     <h3 id="zhs-c3-3">3.3 CPU 使用限制</h3>
-    <p>服务器之 CPU 使用率于一小时内，不得长时间维持于 80% 以上。情节严重者，系统得降低其性能或强制关机。</p>
+    <p>服务器之 CPU 使用率不得长时间维持于其配额上限，并影响其他用户。情节严重者，系统得降低其性能或强制关机。</p>
     <h3 id="zhs-c3-4">3.4 磁盘空间上限</h3>
-    <p>一般用户每台服务器之磁盘空间（Pterodactyl 面板之 Disk）上限为 1 GB，管理员另行配置。服务器内所有文件，包含世界存档、日志、临时文件、模块、<code>node_modules</code> 及备份文件，均计入用量，并以面板显示之数据为准。</p>
+    <p>每台服务器之磁盘空间（Pterodactyl 面板之 Disk）依类型配置：普通服务器为 64 MB ～ 1 GB，Minecraft 服务器为 1 ～ 5 GB，管理员另行配置。服务器内所有文件，包含世界存档、日志、临时文件、模块、<code>node_modules</code> 及备份文件，均计入用量，并以面板显示之数据为准。</p>
     <h3 id="zhs-c3-5">3.5 超过磁盘配额之处理</h3>
     <p>磁盘用量超过上限时，面板得阻止服务器启动、无法上传或写入文件，并可能导致存档损毁或遗失。用户应于收到通知后 48 小时内自行清理；逾期者，管理员得直接删除超额文件（优先处理日志、临时文件及备份）或停用服务器。因超额造成之数据损毁或遗失，本服务不负任何责任。</p>
     <h3 id="zhs-c3-6">3.6 禁止规避磁盘限制</h3>
@@ -1115,7 +1115,7 @@ html[data-ui="zh-Hans"] { --font: Inter, ui-sans-serif, system-ui, -apple-system
     <p class="lead">本章说明本服务如何搜集、使用及保护用户之个人数据。</p>
 
     <h3 id="zhs-c8-1">8.1 搜集之数据</h3>
-    <p>本服务搜集之数据报含：Discord 账号信息（ID、名称、头像）、登录时之 IP 地址、邀请与点数记录、服务器资源使用量，以及面板与主机产生之活动与系统日志。本服务不搜集用户无需提供之数据。</p>
+    <p>本服务搜集之数据包含：Discord 账号信息（ID、名称、头像）、登录时之 IP 地址、邀请与点数记录、服务器资源使用量，以及面板与主机产生之活动与系统日志。本服务不搜集用户无需提供之数据。</p>
     <h3 id="zhs-c8-2">8.2 搜集目的</h3>
     <p>所搜集之数据仅用于提供服务、防止滥用与多重账号、处理违规与申诉、维护信息安全及统计资源使用情形，不用于广告或其他无关之用途。</p>
     <h3 id="zhs-c8-3">8.3 不贩售、不公开</h3>
@@ -1174,7 +1174,7 @@ html[data-ui="zh-Hans"] { --font: Inter, ui-sans-serif, system-ui, -apple-system
     <h3 id="zhs-c10-2">10.2 解释权</h3>
     <p>Wayne 保留本条款之最终解释权。</p>
 
-    <div class="doc-footer">最后更新于 <time datetime="2026-10-14">2026 年 10 月 14 日</time></div>
+    <div class="doc-footer">最后更新于 <time datetime="2026-12-15">2026 年 12 月 15 日</time></div>
   </main>
 
   <aside class="aside" aria-label="本頁目錄" data-i18n-aria="onThisPage">
